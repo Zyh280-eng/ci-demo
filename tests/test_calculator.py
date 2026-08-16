@@ -1,4 +1,4 @@
-﻿"""Tests for calculator module."""
+"""Tests for calculator module."""
 
 import pytest
 from app.calculator import add, subtract, multiply, divide
