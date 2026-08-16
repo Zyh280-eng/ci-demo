@@ -9,6 +9,8 @@ htmlcov/
 reports/
 allure-results/
 allure-report/
+.venv/
+venv/
 *.egg
 .vscode/
 .idea/
